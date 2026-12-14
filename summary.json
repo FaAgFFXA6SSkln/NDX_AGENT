@@ -1,15 +1,15 @@
 {
-  "updated_at_utc": "2026-12-14T04:14:44.384987+00:00",
-  "date": "2026-12-11",
-  "ndx": 26312.849609375,
-  "ndx_sma200": 28197.973984375,
+  "updated_at_utc": "2026-12-14T22:06:55.657347+00:00",
+  "date": "2026-12-14",
+  "ndx": 25951.630859375,
+  "ndx_sma200": 28202.931943359374,
   "ndx_peak": 31292.076171875,
-  "ndx_drawdown": -15.9121,
-  "ndx_distance_from_sma200": -6.685318512757621,
-  "vix": 26.23,
-  "dgs10": 4.93,
-  "dgs10_3m_change": -0.03000000000000025,
-  "qld_target": 25.0,
+  "ndx_drawdown": -17.066446,
+  "ndx_distance_from_sma200": -7.982507238983927,
+  "vix": 23.25,
+  "dgs10": 4.88,
+  "dgs10_3m_change": -0.1200000000000001,
+  "qld_target": 50.0,
   "confirmation": {
     "status": "WAITING",
     "count": 1,
@@ -17,22 +17,22 @@
     "confirmed_target": null,
     "recent_targets": [
       {
-        "date": "2026-12-09",
-        "target": 50.0
-      },
-      {
         "date": "2026-12-10",
         "target": 50.0
       },
       {
         "date": "2026-12-11",
         "target": 25.0
+      },
+      {
+        "date": "2026-12-14",
+        "target": 50.0
       }
     ]
   },
   "rules": {
     "ndx_vs_sma200": "50%",
-    "vix_adjustment": -25,
+    "vix_adjustment": 0,
     "dgs10_adjustment": 0,
     "drawdown": "DD <= -15%"
   }
