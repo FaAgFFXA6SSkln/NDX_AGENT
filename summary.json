@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-22T11:10:39.330712+00:00",
-  "date": "2026-12-21",
-  "ndx": 27897.919921875,
-  "ndx_sma200": 28256.143642578125,
+  "updated_at_utc": "2026-12-22T18:57:43.917861+00:00",
+  "date": "2026-12-22",
+  "ndx": 27479.865234375,
+  "ndx_sma200": 28268.70671875,
   "ndx_peak": 31292.076171875,
-  "ndx_drawdown": -10.846696,
-  "ndx_distance_from_sma200": -1.2677728611321548,
-  "vix": 17.39,
+  "ndx_drawdown": -12.182672,
+  "ndx_distance_from_sma200": -2.7905114026733235,
+  "vix": 17.0,
   "dgs10": 4.98,
-  "dgs10_3m_change": 0.020000000000000462,
+  "dgs10_3m_change": -0.1299999999999999,
   "qld_target": 50.0,
   "confirmation": {
     "status": "CONFIRMED",
@@ -17,15 +17,15 @@
     "confirmed_target": 50.0,
     "recent_targets": [
       {
-        "date": "2026-12-17",
-        "target": 50.0
-      },
-      {
         "date": "2026-12-18",
         "target": 50.0
       },
       {
         "date": "2026-12-21",
+        "target": 50.0
+      },
+      {
+        "date": "2026-12-22",
         "target": 50.0
       }
     ]
